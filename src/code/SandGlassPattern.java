@@ -15,6 +15,7 @@ public class SandGlassPattern {
 				
 			}
 			System.out.println();
+			
 		}
 		
 
