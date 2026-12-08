@@ -9,5 +9,5 @@ public class IfElse {
             System.out.println("Right to Vote");
         }
     }
-    
+    ;
 }
