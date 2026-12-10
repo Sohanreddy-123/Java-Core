@@ -5,18 +5,25 @@ public class SecondLargestDigit {
 
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
-		int[] arr = new int[n];
-		for(int i=0;i<arr.length;i++) {
-			for (int j=0;j<arr;i++) {
-				if(i>j) {
-					System.out.println(i);
-				}
+		int a=sc.nextInt();
+		int Largest=0;
+		int sl=0;
+				int sum = 0;
+			while(a>0) {
+				int rem=a%10;
+				if(rem>Largest) {
+					sl=Largest;
+					Largest=rem;
+			}else if(sl<rem && rem<Largest) {
+				sl=rem;5
 			}
+				a=a/10;
 		}
-		
-		
-		
+			
+			System.out.println(sl);
+			
 
 	}
 
 }
+
