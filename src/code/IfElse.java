@@ -1,5 +1,4 @@
-package code;
-
+import java.util.*;
 public class IfElse {
     public static void main(String[] args){
         int age=15;
@@ -9,5 +8,5 @@ public class IfElse {
             System.out.println("Right to Vote");
         }
     }
-    ;
+    
 }

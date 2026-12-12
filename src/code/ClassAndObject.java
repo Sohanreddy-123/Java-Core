@@ -20,6 +20,7 @@ public class ClassAndObject {
 		Employee Emp = new Employee();
 
 		Emp.breakTimeTaken();
+		Emp.workInOffice();
 		
 	}
 
