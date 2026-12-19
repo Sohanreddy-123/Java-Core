@@ -17,7 +17,7 @@ class ConstructorType {
     void Setage(int age){
         this.age = age;
     }
-    int Getage(){
+    int Getage(){.
        return age;
     }
 }
