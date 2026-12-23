@@ -1,3 +1,4 @@
+//This code print's First 50 odd numbers
 package code;
 
 import java.util.Scanner;
