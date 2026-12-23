@@ -1,3 +1,4 @@
+//This code is about booleans
 package code;
 
 public class TrueandFalse {
