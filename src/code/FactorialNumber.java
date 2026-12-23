@@ -1,3 +1,4 @@
+//This code is About Fractional Numbers.
 package code;
 
 import java.util.Scanner;
