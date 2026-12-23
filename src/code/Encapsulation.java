@@ -1,4 +1,4 @@
-//Encapsulation
+//This code is about Encapsulation
 class Addition {
 
     private int a;
