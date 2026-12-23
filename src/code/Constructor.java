@@ -1,3 +1,5 @@
+// This code is about Constructor
+
 class ConstructorType {
 
     private int age;
@@ -27,6 +29,7 @@ public class Constructor {
     public static void main(String args[]) {
 
         ConstructorType cstr = new ConstructorType("Sohan",23);
+
           System.out.println(cstr.GetName());
           System.out.println(cstr.Getage());
     }
