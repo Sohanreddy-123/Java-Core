@@ -1,3 +1,4 @@
+//This code is about sum of given numbers
 package code;
 
 import java.util.Scanner;
