@@ -1,3 +1,4 @@
+//This code is about to find Even or Odd Number
 package code;
 import java.util.*;
 public class EvenandOddCount {
