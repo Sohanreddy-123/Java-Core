@@ -1,3 +1,4 @@
+//This code is one of the pattern
 package code;
 
 public class SandGlassPattern {
