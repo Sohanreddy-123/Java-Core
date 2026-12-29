@@ -1,3 +1,4 @@
+//This code tells you about the While loop
 package code;
 
 import java.util.Scanner;
