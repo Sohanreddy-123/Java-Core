@@ -1,3 +1,4 @@
+//This code is about Ternary Operator.
 package code;
 import java.util.Scanner;
 public class Ternary {
