@@ -1,3 +1,4 @@
+//This code prints about the E Star pattern
 package code;
 
 public class PatternE {
