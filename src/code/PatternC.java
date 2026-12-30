@@ -1,3 +1,4 @@
+//This code Prints the C star pattern
 package code;
 
 public class PatternC {
