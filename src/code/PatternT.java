@@ -1,3 +1,4 @@
+//This code prints about the T Star pattern
 package code;
 
 /*public class PatternT {
