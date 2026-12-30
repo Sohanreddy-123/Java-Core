@@ -1,3 +1,4 @@
+////This code prints about the A Star pattern
 package code;
 
 public class PatternA {
