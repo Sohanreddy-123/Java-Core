@@ -1,3 +1,4 @@
+//This code is about type casting
 package code;
 
 public class TypeCasting {
